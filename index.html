@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aji & Lisa Wedding</title>
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="overlay">
+    <h3>QS. Ar-Rum : 21</h3>
+    <p class="ayat">
+      "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan hidup dari jenismu sendiri..."
+    </p>
+
+    <h1>Aji & Lisa</h1>
+    <p>20 Agustus 2026</p>
+    <a href="#content" class="btn">Buka Undangan</a>
+  </div>
+</section>
+
+<!-- CONTENT -->
+<section id="content" class="content">
+
+  <h2>Save The Date</h2>
+  <div id="countdown"></div>
+
+  <div class="card">
+    <h3>Akad</h3>
+    <p>20 Agustus 2026 - 10.00 WIB</p>
+  </div>
+
+  <div class="card">
+    <h3>Resepsi</h3>
+    <p>20 Agustus 2026 - 12.00 WIB</p>
+  </div>
+
+  <div class="card">
+    <h3>Lokasi</h3>
+    <p>Gedung Wanita Cirebon</p>
+  </div>
+
+  <!-- FOTO PREWEDDING -->
+  <h2>Our Moments</h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1519741497674-611481863552">
+    <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486">
+  </div>
+
+  <!-- LOVE STORY -->
+  <h2>Love Story</h2>
+  <div class="story">
+    <p><strong>Awal Bertemu</strong><br>
+    Tahun 2021 kami dipertemukan dalam sebuah momen sederhana.</p>
+
+    <p><strong>Komitmen</strong><br>
+    Tahun 2023 kami memutuskan melangkah bersama.</p>
+
+    <p><strong>Menuju Halal</strong><br>
+    2026 menjadi awal perjalanan suci kami.</p>
+  </div>
+
+  <!-- RSVP -->
+  <h2>Konfirmasi Kehadiran</h2>
+  <form id="rsvpForm">
+    <input type="text" id="name" placeholder="Nama Anda" required>
+    <select id="status" required>
+      <option value="">Pilih Kehadiran</option>
+      <option value="Hadir">Hadir</option>
+      <option value="Tidak Hadir">Tidak Hadir</option>
+    </select>
+    <button type="submit" class="btn">Kirim</button>
+  </form>
+
+  <h3>Total Tamu Hadir: <span id="hadirCount">0</span></h3>
+
+  <div id="guestbook"></div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
